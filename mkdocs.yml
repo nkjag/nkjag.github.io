@@ -1,0 +1,67 @@
+site_name: Nandakishor R Jahagirdar
+site_url: https://nandakishorjahagirdar.github.io
+site_description: Software Engineer | Python · LLMs · Cloud-Native | 7 Years
+site_author: Nandakishor R Jahagirdar
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+    - header.autohide
+  icon:
+    logo: material/code-braces
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+nav:
+  - Home: index.md
+  - Experience: experience.md
+  - Projects: projects.md
+  - Skills: skills.md
+  - Contact: contact.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/nandakishor-jahagirdar
+      name: LinkedIn
+    - icon: fontawesome/brands/github
+      link: https://github.com/nandakishorjahagirdar
+      name: GitHub
+    - icon: fontawesome/solid/envelope
+      link: mailto:nkishor.jahagirdar@gmail.com
+      name: Email
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - tables
+  - def_list
