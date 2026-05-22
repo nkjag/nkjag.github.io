@@ -1,0 +1,334 @@
+/* ── Hero ───────────────────────────────────────────── */
+.hero {
+  padding: 4rem 0 2rem 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.hero .subtitle {
+  font-size: 1.1rem;
+  opacity: 0.72;
+  margin-bottom: 0.6rem;
+}
+
+.hero .location {
+  font-size: 0.9rem;
+  opacity: 0.5;
+  margin-bottom: 2rem;
+}
+
+/* ── CTA Buttons ────────────────────────────────────── */
+.cta-buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+  transition: all 0.18s ease;
+}
+
+.cta-btn-primary {
+  background: var(--md-primary-fg-color);
+  color: white !important;
+}
+
+.cta-btn-primary:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.cta-btn-secondary {
+  border: 1.5px solid var(--md-primary-fg-color);
+  color: var(--md-primary-fg-color) !important;
+}
+
+.cta-btn-secondary:hover {
+  background: var(--md-primary-fg-color);
+  color: white !important;
+  transform: translateY(-1px);
+}
+
+/* ── Stats Grid ─────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-radius: 10px;
+  background: var(--md-code-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--md-primary-fg-color);
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  opacity: 0.65;
+  margin-top: 0.3rem;
+  line-height: 1.4;
+}
+
+/* ── Availability Card ──────────────────────────────── */
+.availability-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.1rem 1.4rem;
+  border-radius: 8px;
+  border: 1px solid #2ecc71;
+  background: rgba(46, 204, 113, 0.06);
+}
+
+.availability-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2ecc71;
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.25);
+  animation: pulse 2.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.25); }
+  50%       { box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.1); }
+}
+
+.availability-content strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+  color: #2ecc71;
+}
+
+.availability-content p {
+  margin: 0;
+  font-size: 0.88rem;
+  opacity: 0.8;
+  line-height: 1.5;
+}
+
+/* ── Skill Chips ────────────────────────────────────── */
+.skill-group {
+  margin-bottom: 1.5rem;
+}
+
+.skill-group h4 {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.3rem 0.85rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: var(--md-primary-fg-color);
+  color: white;
+}
+
+.chip-secondary {
+  background: transparent;
+  color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--light);
+}
+
+/* ── Timeline ───────────────────────────────────────── */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0.45rem;
+  top: 0.5rem;
+  bottom: 0;
+  width: 2px;
+  background: var(--md-primary-fg-color);
+  opacity: 0.2;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2.5rem;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -1.6rem;
+  top: 0.45rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--md-primary-fg-color);
+}
+
+.timeline-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  margin-bottom: 0.2rem;
+}
+
+.timeline-company {
+  font-size: 0.88rem;
+  color: var(--md-primary-fg-color);
+  margin-bottom: 0.8rem;
+  opacity: 0.85;
+}
+
+/* ── Education Card ─────────────────────────────────── */
+.edu-card {
+  padding: 1.2rem 1.5rem;
+  border-radius: 8px;
+  background: var(--md-code-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.edu-degree {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.edu-institute {
+  font-size: 0.9rem;
+  opacity: 0.75;
+  margin-bottom: 0.2rem;
+}
+
+.edu-meta {
+  font-size: 0.8rem;
+  opacity: 0.5;
+}
+
+/* ── Project Cards ──────────────────────────────────── */
+.project-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  border-color: var(--md-primary-fg-color);
+  transform: translateY(-2px);
+}
+
+.project-card h3 {
+  margin-bottom: 0;
+  font-size: 1.05rem;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0;
+}
+
+.tag {
+  font-size: 0.72rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  background: var(--md-code-bg-color);
+  color: var(--md-primary-fg-color);
+  border: 1px solid var(--md-primary-fg-color--light);
+  font-family: var(--md-code-font);
+}
+
+.project-impact {
+  font-size: 0.8rem;
+  opacity: 0.55;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.badge-wip {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: #f39c12;
+  color: #fff;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  margin-left: 0.6rem;
+  vertical-align: middle;
+}
+
+/* ── Contact ────────────────────────────────────────── */
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.contact-row:last-child {
+  border-bottom: none;
+}
+
+.contact-icon {
+  width: 1.4rem;
+  text-align: center;
+  opacity: 0.5;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.contact-row a {
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+}
+
+.contact-row a:hover {
+  color: var(--md-primary-fg-color);
+}
