@@ -1,9 +1,12 @@
-# Home
+---
+hide:
+  - title
+---
 
 <div class="hero">
   <h1>Nandakishor R Jahagirdar</h1>
   <p class="subtitle">Software Engineer &nbsp;·&nbsp; Python · LLMs · Cloud-Native &nbsp;·&nbsp; 7 Years</p>
-  <p class="location">📍 Bengaluru, India</p>
+  <p class="location">Bengaluru, India</p>
   <div class="cta-buttons">
     <a href="projects/" class="cta-btn cta-btn-primary">View Projects</a>
     <a href="experience/" class="cta-btn cta-btn-secondary">Experience</a>
@@ -13,17 +16,15 @@
 
 ---
 
-## About Me
+## About
 
 Software Engineer with **7 years of experience** building AI-powered developer tools and cloud-native backend systems. At Mavenir, I built an **AI-powered Code Review Agent** using GitHub Copilot — automated PR analysis and feedback adopted by **3,000+ engineers globally**.
 
-I work at the intersection of **AI and backend engineering**, leveraging LLMs and automation to solve real engineering problems at scale. Strong foundation in Python, OOP, REST APIs, and distributed systems. Currently deepening expertise in **DSA and System Design**.
-
-Open to **Senior Software Engineer** roles in Backend · AI Tooling · Platform Engineering.
+I work at the intersection of **AI and backend engineering**, leveraging LLMs and automation to solve real engineering problems at scale. Strong foundation in Python, OOP, REST APIs, and distributed systems.
 
 ---
 
-## Impact at a Glance
+## Key Metrics
 
 <div class="stats-grid">
   <div class="stat-card">
@@ -46,16 +47,12 @@ Open to **Senior Software Engineer** roles in Backend · AI Tooling · Platform 
 
 ---
 
-## Currently Learning
+## Availability
 
-<div class="learning-item">▶ &nbsp; Data Structures & Algorithms</div>
-<div class="learning-item">▶ &nbsp; System Design (HLD)</div>
-<div class="learning-item">▶ &nbsp; Low Level Design & OOP Patterns</div>
-
----
-
-## Open To
-
-✔ &nbsp; Senior Software Engineer roles  
-✔ &nbsp; Bengaluru / Remote  
-✔ &nbsp; Backend · AI Tooling · Platform Engineering
+<div class="availability-card">
+  <div class="availability-dot"></div>
+  <div class="availability-content">
+    <strong>Open to new opportunities</strong>
+    <p>Seeking <strong>AI / ML Engineer</strong> or <strong>Senior Software Engineer</strong> roles in Backend Engineering, AI / LLM Tooling, or Platform Engineering. Available in Bengaluru or Remote.</p>
+  </div>
+</div>
